@@ -3,11 +3,18 @@
 > _where modern alchemists cook_
 
 [![Version](https://img.shields.io/github/package-json/v/lacerbi/athanor?label=Version)](https://github.com/lacerbi/athanor)
-[![Status: WIP](https://img.shields.io/badge/Status-Work%20In%20Progress-yellow)](https://github.com/lacerbi/athanor)
+[![Status: Unmaintained](https://img.shields.io/badge/Status-Unmaintained-red)](https://github.com/lacerbi/athanor)
 [![Stage: Alpha](https://img.shields.io/badge/Stage-Alpha-yellow)](https://github.com/lacerbi/athanor)
 [![Sponsor me on GitHub](https://img.shields.io/badge/Sponsor-%E2%9D%A4-%23db61a2.svg?logo=GitHub)](https://github.com/sponsors/lacerbi)
 [![Node.js >=18.x](https://img.shields.io/badge/Node.js-%3E%3D18.x-brightgreen)](https://nodejs.org/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+
+> [!WARNING]
+> **Athanor is no longer maintained, and this repository is archived (December 2026).**
+>
+> Athanor was built for a workflow in which you copy your files and task into an AI chat, then paste the AI's answer back into your project. Coding agents that run locally, such as Claude Code or Codex, now read the project, edit the files and run the tests themselves. With these agents, Athanor no longer has a reason to exist, at least in this form.
+>
+> The released builds use an old version of Electron and other dependencies with known security vulnerabilities, and these will not be fixed. Please do not install or run Athanor. The code stays here for reference; the rest of this README describes the project as it was.
 
 Athanor is a desktop app for AI-assisted workflows, from coding to technical writing. **Athanor does not require API keys.**
 
